@@ -27,6 +27,7 @@ ifeq ($(QC_PROP),true)
     BOARD_USES_QCOM_AUDIO_V2 := true
     BOARD_USE_QCOM_TESTONLY := true
     TARGET_USES_SF_BYPASS := false
+    TARGET_USES_C2D_COMPOSITION := true
 
    ifneq ($(BUILD_TINY_ANDROID), true)
     BOARD_GPS_LIBRARIES := libloc
@@ -35,8 +36,8 @@ ifeq ($(QC_PROP),true)
     BOARD_HAS_QCOM_WLAN := true
     BOARD_WPA_SUPPLICANT_DRIVER := WEXT
     WPA_SUPPLICANT_VERSION := VER_0_6_X
-    WIFI_DRIVER_MODULE_PATH := "/system/lib/modules/volans_rf.ko"
-    WIFI_DRIVER_MODULE_NAME := "volans_rf"
+    WIFI_DRIVER_MODULE_PATH := "/system/lib/modules/libra.ko"
+    WIFI_DRIVER_MODULE_NAME := "libra"
     endif   # !BUILD_TINY_ANDROID
 
 else
@@ -72,7 +73,7 @@ BOARD_NAND_PAGE_SIZE := 2048
 
 TARGET_USERIMAGES_USE_EXT2 := true
 TARGET_PERSISTIMAGES_USE_EXT2 := true
-TARGET_USES_UNCOMPRESSED_KERNEL := true
+TARGET_USES_UNCOMPRESSED_KERNEL := false
 TARGET_USES_LAUNCHER_V1 := true
 TARGET_NO_USE_ROTATOR := true
 
