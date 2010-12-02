@@ -58,3 +58,9 @@ persist.timed.enable=true
 
 # System props for audio
 persist.audio.fluence.mode=endfire
+
+#
+# system prop for opengles version
+#
+# 131072 is decimal for 0x20000 to report version 2
+ro.opengles.version=131072
