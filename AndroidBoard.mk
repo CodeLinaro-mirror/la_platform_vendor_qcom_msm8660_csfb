@@ -50,9 +50,9 @@ ALL_PREBUILT += $(file)
 $(file) : $(LOCAL_PATH)/ffa-keypad.kl | $(ACP)
 	$(transform-prebuilt-to-target)
 
-file := $(TARGET_OUT_KEYLAYOUT)/handset.kl
+file := $(TARGET_OUT_KEYLAYOUT)/8660_handset.kl
 ALL_PREBUILT += $(file)
-$(file) : $(LOCAL_PATH)/handset.kl | $(ACP)
+$(file) : $(LOCAL_PATH)/8660_handset.kl | $(ACP)
 	$(transform-prebuilt-to-target)
 
 include $(CLEAR_VARS)
@@ -71,6 +71,11 @@ $(file) : $(LOCAL_PATH)/vold.fstab | $(ACP)
 file := $(TARGET_ROOT_OUT)/init.target.rc
 ALL_PREBUILT += $(file)
 $(file) : $(LOCAL_PATH)/init.target.rc | $(ACP)
+	$(transform-prebuilt-to-target)
+
+file := $(TARGET_OUT)/etc/init.qcom.modem_links.sh
+ALL_PREBUILT += $(file)
+$(file) : $(LOCAL_PATH)/init.qcom.modem_links.sh | $(ACP)
 	$(transform-prebuilt-to-target)
 
 ifeq ($(strip $(BOARD_HAS_QCOM_WLAN)),true)
