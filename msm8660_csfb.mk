@@ -27,3 +27,4 @@ include frameworks/base/data/sounds/OriginalAudio.mk
 PRODUCT_BRAND := qcom
 PRODUCT_NAME := msm8660_csfb
 PRODUCT_DEVICE := msm8660_csfb
+PRODUCT_LOCALES := hdpi
