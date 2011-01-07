@@ -59,5 +59,16 @@ case `ls q6.mdt 2>/dev/null` in
         ;;
 esac
 
+MISC_MDM=/system/etc/firmware/misc_mdm/image
+cd $MISC_MDM
+ln -s $MISC_MDM/amss.mbn /system/etc/firmware/amss.mbn 2>/dev/null
+ln -s $MISC_MDM/dsp1.mbn /system/etc/firmware/dsp1.mbn 2>/dev/null
+ln -s $MISC_MDM/dsp2.mbn /system/etc/firmware/dsp2.mbn 2>/dev/null
+ln -s $MISC_MDM/dbl.mbn /system/etc/firmware/dbl.mbn 2>/dev/null
+ln -s $MISC_MDM/osbl.mbn /system/etc/firmware/osbl.mbn 2>/dev/null
+ln -s $MISC_MDM/efs1.mbn /system/etc/firmware/efs1.mbn 2>/dev/null
+ln -s $MISC_MDM/efs2.mbn /system/etc/firmware/efs2.mbn 2>/dev/null
+
+
 cd /
 
