@@ -57,3 +57,6 @@ on property:init.svc.bootanim=stopped
     start dcvs0
     start dcvs1
     start mpdecision
+
+service qrngd /system/bin/qrngd -f
+    user root
