@@ -38,6 +38,10 @@ on emmc-fs
     exec /system/bin/sh /system/etc/init.qcom.modem_links.sh
     mount ext4 /dev/block/mmcblk0p12 /system remount ro barrier=0
 
+on post-fs
+    wait /dev/ttyHSL1
+    mkdir /data/qcks 0770 system system
+
 service kickstart /system/bin/qcks l
     oneshot
 
