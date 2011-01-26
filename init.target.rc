@@ -43,6 +43,7 @@ on post-fs
     mkdir /data/qcks 0770 system system
 
 service kickstart /system/bin/qcks l
+    user system
     oneshot
 
 service dcvs0 /system/bin/dcvs --cpu=0 --slacktime=64
