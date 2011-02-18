@@ -58,8 +58,6 @@ service mpdecision /system/bin/mpdecision --Nw=2.1 --Tw=100 --Ns=1.1 --Ts=70
     disabled
 
 on property:init.svc.bootanim=stopped
-    start dcvs0
-    start dcvs1
     start mpdecision
 
 service qrngd /system/bin/qrngd -f
