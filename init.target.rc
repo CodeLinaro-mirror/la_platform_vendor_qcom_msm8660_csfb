@@ -33,8 +33,8 @@ on emmc-fs
     wait /dev/block/mmcblk0p1
     mount vfat /dev/block/mmcblk0p1 /system/etc/firmware/misc ro shortname=lower
     mkdir /system/etc/firmware/misc_mdm 0771 system system
-    wait /dev/block/mmcblk0p16
-    mount vfat /dev/block/mmcblk0p16 /system/etc/firmware/misc_mdm ro shortname=lower
+    wait /dev/block/mmcblk0p17
+    mount vfat /dev/block/mmcblk0p17 /system/etc/firmware/misc_mdm ro shortname=lower
     exec /system/bin/sh /system/etc/init.qcom.modem_links.sh
     mount ext4 /dev/block/mmcblk0p12 /system remount ro barrier=0
 
