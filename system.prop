@@ -65,3 +65,8 @@ persist.audio.fluence.mode=endfire
 #
 # 131072 is decimal for 0x20000 to report version 2
 ro.opengles.version=131072
+
+#
+# system prop for Bluetooth FTP profile
+#
+ro.qualcomm.bluetooth.ftp=true
